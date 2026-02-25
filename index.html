@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas</title>
+    <style>
+        table, tr, td, th{
+            border: solid 1px indigo;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tablas en html</h1>
+    <hr>
+    <table>
+        <tr> <!-- table row-->
+            <th>Nro</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Santiago</td>
+            <td>Matta</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Cesar</td>
+            <td>Peralta</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Lucas</td>
+            <td>Quintana</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Mauricio</td>
+            <td>Baez</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Chilly</td>
+            <td>Willy</td>
+        </tr>
+    </table>
+    <hr>
+    <form action="#">
+        <fieldset>
+            <legend>LOGIN</legend>
+            <label for="inNombre">Nombre:</label>
+            <input type="text" placeholder="Ingresa tu nombre..."id ="inNombre">
+            <label for="inApellido">Apellido:</label>
+            <input type="text" placeholder="Ingresa tu Apellido..." id="inApellido"><br>
+            <label for="inPassword">Password:</label>
+            <input type="password" id="inPassword"placeholder="ingresa tu contraseña...">
+            <label for="inEmail">Email:</label>
+            <input type="email" id="inEmail"placeholder="Ingresa tu email..."><br>
+            <label for="inNumero">Numero:</label>
+            <input type="number" id="inNumero"placeholder="Ingresa tu nro...">
+            <label for="">Sexo</label>
+            <input type="radio"><span>Masculino</span>
+            <input type="radio"><span>Femenino</span><br>
+
+            <label for="">Colores favoritos:</label>
+            <input type="checkbox"> <span>Rojo rojizo</span>
+            <input type="checkbox"> <span>Amarillo verdoso</span>
+            <input type="checkbox"> <span>Verde azulado</span><br>
+
+            <input type="submit" value="Click para enviar!">
+            <input type="button" value="ENVIAR!"><br>
+
+            <input type="file"placeholder="sube tu archivo"><br>
+            <input type="color"placeholder="elige tu color"><br>
+            <input type="search"placeholder="search"><br>
+            <input type="url"placeholder="sube una url"><br>
+            <input type="tel"><br>
+            <input type="date"><br>
+            <input type="datetime-local"><br>
+            <input type="week"><br> 
+            <input type="month"><br>
+            <textarea name="50" rows="5"></textarea><br>
+            <select>
+                <option value="">--Selecciona un lenguaje--</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JAVASCRIPT">JAVASCRIPT</option>
+                <option value="PHP">PHP</option>
+            </select>
+
+        </fieldset>
+    </form>
+</body>
+</html>
