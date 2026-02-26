@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<style>
+    main {
+        display: grid;
+        width: 100%;
+        justify-content: center;
+    }
+
+    form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        background-color: #FAFAFA;
+        width: 90%;
+        padding: 10px;
+    }
+</style>
+
+<body>
+    <main>
+        <h1>Datos personales del paciente</h1>
+        <form>
+        <label for="inDNI">DNI</label>
+        <input type="tel">
+        <label for="inFoto">Foto</label>
+        <input type="file" placeholder="Seleccionar archivo">
+        <label for="inNombre">Nombres</label>
+        <input type="text" placeholder="Ingresa tu nombre">
+        <label for="inApellido">Apellidos</label>
+        <input type="text">
+        <label for="inFechadenacimiento">Fecha de nacimiento</label>
+        <input type="date">
+        <label for="inSexo">Sexo</label>
+        <select>
+            <option value="">Selecciona</option>
+            <option value="Masculino">Masculino</option>
+            <option value="Femenino">Femenino</option>
+        </select>
+        <label for="inNombredelrepresentante">Nombre del representante</label>
+        <input type="text">
+        <label for="inTelefono">Telefono</label>
+        <input type="tel">
+        <label for="inSala">Sala</label>
+        <select>
+            <option value="">Selecciona</option>
+            <option value="Emergencia">Emergencia</option>
+            <option value="Sala A">Sala A</option>
+            <option value="Laboratorio">Laboratorio</option>
+            <option value="Rayos X">Rayos X</option>
+            <option value="Hospitalizacion">Hospitalizacion</option>
+        </select>
+        <label for="inDireccion">Direccion</label>
+        <input type="text">
+        <label for="inPais">Pais</label>
+        <select>
+            <option value="">Selecciona</option>
+            <option value="Colombia">Colombia</option>
+            <option value="Venezuela">Venezuela</option>
+            <option value="Ecuador">Ecuador</option>
+            <option value="Peru">Peru</option>
+            <option value="Panama">Panama</option>
+            <option value="Brasil">Brasil</option>
+        </select>
+        <label for="inDepartamento">Departamento</label>
+        <input type="text">
+        <label for="inDistrito">Distrito</label>
+        <input type="text">
+        <label for="inEstadocivil">Estado civil</label>
+        <select>
+            <option value="">Selecciona</option>
+            <option value="Soltero">Soltero</option>
+            <option value="Casado">Casado</option>
+            <option value="Viudo">Viudo</option>
+            <option value="Union libre">Union libre</option>
+            <option value="Separado">Separado</option>
+            <option value="Divorciado">Divorciado</option>
+        </select>
+        <label for="inEmergencia">Emergencia</label>
+        <input type="text">
+        <label for="inGruposanguineo">Grupo sanguineo</label>
+        <select>
+            <option value="">Selecciona</option>
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+        </select>
+        <label for="inVIH">VIH</label>
+        <select>
+            <option value="">Selecciona</option>
+            <option value="Si">Si</option>
+            <option value="No">No</option>
+        </select>
+        <label for="inOcupacion">Ocupacion</label>
+        <input type="text">
+        <label for="inPeso">Peso</label>
+        <input type="text">
+        <label for="inTalla">Talla</label>
+        <input type="text">
+        <label for="inAlergico">Alergico</label>
+        <textarea name="70" rows="5"></textarea>
+        <label for="inMedicamentosquetomaactualmente">Medicamentos que toma actualmente</label>
+        <textarea name="70" rows="5"></textarea>
+        <label for="inEnfermedadesquetiene">Enfermedades que tiene</label>
+        <textarea name="70" rows="5"></textarea>
+        <input type="submit" value="Registrar">
+        <input type="reset" value ="Limpiar">
+        </form>
+    </main>
+</body>
+
+</html>
