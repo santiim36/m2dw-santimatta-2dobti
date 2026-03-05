@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagenes</title>
+</head>
+<body>
+    <h1>Imagenes en html</h1>
+    <hr>
+    <section>
+        <img src="smile_540x540.png"
+        alt="Imagen de cubo sonriente."
+        title="Cubo de color azul sonriente sin dientes."
+        >
+    </section>
+    <section>
+        <picture>
+            <source media="(width>=1200px)" srcset="image/messi_1920x1080.jpg">
+            <source media="(width>=700px)" srcset="image/pasto_720x480.jpg">
+            <img src="image/montaña_720x480.avif" alt="montaña">
+        </picture>
+    </section>
+</body>
+</html>
